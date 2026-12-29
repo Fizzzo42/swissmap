@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2022"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true,
+    "types": [],
+    "allowJs": true
+  },
+  "include": [
+    "worker",
+    "server/ocpi.ts",
+    "server/tesla.ts",
+    "server/prices.ts",
+    "server/time.ts",
+    "server/types.ts",
+    "worker-configuration.d.ts",
+    "shared"
+  ]
+}

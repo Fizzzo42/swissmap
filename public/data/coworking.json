@@ -1,0 +1,4145 @@
+{
+ "updatedAt": "2026-12-29",
+ "places": [
+  {
+   "id": "zentralbibliothek-zuerich",
+   "name": "Zentralbibliothek Zürich",
+   "type": "library",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Zähringerplatz 6, 8001 Zürich",
+   "lat": 47.37424,
+   "lng": 8.54546,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "many",
+   "wifi": "free-registration",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–22:00; Sat–Sun 09:00–19:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "sun": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ]
+    },
+    "note": "Reading rooms P0–P3.",
+    "sundayMonths": null
+   },
+   "vibe": "Quiet reading rooms, plus a Collab Space for talking",
+   "url": "https://www.zb.uzh.ch/de/services/lernplatze",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zentralbibliothek%20Z%C3%BCrich%2C%20Z%C3%A4hringerplatz%206%2C%208001%20Z%C3%BCrich",
+   "osmId": "way/33806633",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "eth-library-reading-room",
+   "name": "ETH Library Reading Room",
+   "type": "university",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Rämistrasse 101, 8092 Zürich",
+   "lat": 47.37645,
+   "lng": 8.54817,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free-registration",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–22:00; Sat–Sun 09:00–17:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "sun": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "150 individual study places in ETH's main building",
+   "url": "https://library.ethz.ch/en/locations-and-media/locations-and-opening-hours/reading-room.html",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ETH%20Library%20Reading%20Room%2C%20R%C3%A4mistrasse%20101%2C%208092%20Z%C3%BCrich",
+   "osmId": "node/2609792667",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "pbz-pestalozzi-bibliothek-altstadt",
+   "name": "PBZ Pestalozzi-Bibliothek Altstadt",
+   "type": "library",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Zähringerstrasse 17, 8001 Zürich",
+   "lat": 47.37471,
+   "lng": 8.5445,
+   "isFree": true,
+   "hasPaidOptions": true,
+   "priceSummary": "Meeting room rental on request",
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 10:00–19:00; Sat 10:00–16:00",
+    "week": {
+     "mon": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Staffed hours. Open Library 06:00–22:00 daily with a PBZ membership.",
+    "sundayMonths": null
+   },
+   "vibe": "Central city library with work and group desks",
+   "url": "https://www.pbz.ch/location/pbz-altstadt/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PBZ%20Pestalozzi-Bibliothek%20Altstadt%2C%20Z%C3%A4hringerstrasse%2017%2C%208001%20Z%C3%BCrich",
+   "osmId": "node/4869996366",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "pbz-oerlikon",
+   "name": "PBZ Oerlikon",
+   "type": "library",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Hofwiesenstrasse 379, 8050 Zürich",
+   "lat": 47.41179,
+   "lng": 8.54522,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 11:00–19:00; Sat 10:00–16:00",
+    "week": {
+     "mon": [
+      [
+       "11:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "11:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "11:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "11:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "11:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Staffed hours. Open Library 06:00–22:00 daily with a PBZ membership.",
+    "sundayMonths": null
+   },
+   "vibe": "Neighbourhood library with work desks",
+   "url": "https://www.pbz.ch/location/pbz-oerlikon/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PBZ%20Oerlikon%2C%20Hofwiesenstrasse%20379%2C%208050%20Z%C3%BCrich",
+   "osmId": "node/135656954",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "pbz-sihlcity",
+   "name": "PBZ Sihlcity",
+   "type": "library",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Kalanderplatz 5, 8045 Zürich",
+   "lat": 47.35804,
+   "lng": 8.52214,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Tue–Fri 12:00–19:00; Sat 10:00–16:00",
+    "week": {
+     "mon": [],
+     "tue": [
+      [
+       "12:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "12:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "12:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "12:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Staffed hours. Open Library 06:00–22:00 daily with a PBZ membership.",
+    "sundayMonths": null
+   },
+   "vibe": "Library branch inside Sihlcity",
+   "url": "https://www.pbz.ch/location/pbz-sihlcity/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PBZ%20Sihlcity%2C%20Kalanderplatz%205%2C%208045%20Z%C3%BCrich",
+   "osmId": "node/452108334",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "pbz-schwamendingen",
+   "name": "PBZ Schwamendingen",
+   "type": "library",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Winterthurerstrasse 531, 8051 Zürich",
+   "lat": 47.40449,
+   "lng": 8.5733,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Tue 14:00–19:00; Wed 10:00–19:00; Thu–Fri 14:00–19:00; Sat 10:00–15:00",
+    "week": {
+     "mon": [
+      [
+       "14:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "14:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "14:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "14:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "15:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Staffed hours. Open Library 06:00–22:00 daily with a PBZ membership.",
+    "sundayMonths": null
+   },
+   "vibe": "Neighbourhood library with work desks",
+   "url": "https://www.pbz.ch/location/pbz-schwamendingen/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PBZ%20Schwamendingen%2C%20Winterthurerstrasse%20531%2C%208051%20Z%C3%BCrich",
+   "osmId": "node/694632568",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "stadtbibliothek-winterthur",
+   "name": "Stadtbibliothek Winterthur",
+   "type": "library",
+   "city": "Winterthur",
+   "canton": "ZH",
+   "address": "Obere Kirchgasse 6, 8400 Winterthur",
+   "lat": 47.49867,
+   "lng": 8.72953,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 09:00–18:30; Sat 09:00–17:00",
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "18:30"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "18:30"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "18:30"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "18:30"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "18:30"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Main city library",
+   "url": "https://winbib.ch/ueber-uns/standorte-oeffnungszeiten/stadtbibliothek",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stadtbibliothek%20Winterthur%2C%20Obere%20Kirchgasse%206%2C%208400%20Winterthur",
+   "osmId": "node/4468111183",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "zhaw-hochschulbibliothek-winterthur",
+   "name": "ZHAW Hochschulbibliothek Winterthur",
+   "type": "university",
+   "city": "Winterthur",
+   "canton": "ZH",
+   "address": "Turbinenstrasse 2, 8400 Winterthur",
+   "lat": 47.49649,
+   "lng": 8.71933,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free-registration",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–19:00; Sat 09:00–17:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Public library hours. Learning landscape open to externals Mon–Sat 07:00–19:00.",
+    "sundayMonths": null
+   },
+   "vibe": "University library open to the public",
+   "url": "https://www.zhaw.ch/de/hochschulbibliothek/arbeiten-lernen/hochschulbibliothek-winterthur",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ZHAW%20Hochschulbibliothek%20Winterthur%2C%20Turbinenstrasse%202%2C%208400%20Winterthur",
+   "osmId": "way/22529741",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "universitaetsbibliothek-basel",
+   "name": "Universitätsbibliothek Basel",
+   "type": "university",
+   "city": "Basel",
+   "canton": "BS",
+   "address": "Schönbeinstrasse 18-20, 4056 Basel",
+   "lat": 47.55945,
+   "lng": 7.58154,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–20:00; Sat 10:00–20:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "20:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Extended hours in exam periods (May/June, Dec/Jan).",
+    "sundayMonths": null
+   },
+   "vibe": "Around 1,550 workspaces across the library",
+   "url": "https://ub.unibas.ch/de/arbeitsplaetze-lernraeume/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universit%C3%A4tsbibliothek%20Basel%2C%20Sch%C3%B6nbeinstrasse%2018-20%2C%204056%20Basel",
+   "osmId": "way/262854698",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "ggg-stadtbibliothek-basel-schmiedenhof",
+   "name": "GGG Stadtbibliothek Basel Schmiedenhof",
+   "type": "library",
+   "city": "Basel",
+   "canton": "BS",
+   "address": "Im Schmiedenhof 10, 4001 Basel",
+   "lat": 47.55681,
+   "lng": 7.58758,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon 12:00–19:00; Tue–Fri 10:00–19:00; Sat 10:00–17:00; Sun 13:00–17:00",
+    "week": {
+     "mon": [
+      [
+       "12:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ],
+     "sun": [
+      [
+       "13:00",
+       "17:00"
+      ]
+     ]
+    },
+    "note": "Staffed hours; extended self-service hours also offered.",
+    "sundayMonths": null
+   },
+   "vibe": "Lively central city library",
+   "url": "https://www.stadtbibliothekbasel.ch/de/schmiedenhof.html",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=GGG%20Stadtbibliothek%20Basel%20Schmiedenhof%2C%20Im%20Schmiedenhof%2010%2C%204001%20Basel",
+   "osmId": "node/3811616618",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "kantonsbibliothek-baselland",
+   "name": "Kantonsbibliothek Baselland",
+   "type": "library",
+   "city": "Liestal",
+   "canton": "BL",
+   "address": "Emma Herwegh-Platz 4, 4410 Liestal",
+   "lat": 47.48578,
+   "lng": 7.73048,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Accessible toilet on ground floor",
+   "powerOutlets": "unknown",
+   "wifi": "unknown",
+   "openingHours": {
+    "summary": "Tue–Fri 09:00–18:30; Sat–Sun 09:00–16:00",
+    "week": {
+     "mon": [],
+     "tue": [
+      [
+       "09:00",
+       "18:30"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "18:30"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "18:30"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "18:30"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "sun": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ]
+    },
+    "note": "Sundays only October to April.",
+    "sundayMonths": "10-04"
+   },
+   "vibe": "Cantonal library with the caffè livro",
+   "url": "https://www.kbl.ch/ueber-uns/kontakt-oeffnungszeiten",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kantonsbibliothek%20Baselland%2C%20Emma%20Herwegh-Platz%204%2C%204410%20Liestal",
+   "osmId": "way/199507914",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "ub-bern-bibliothek-muenstergasse",
+   "name": "UB Bern – Bibliothek Münstergasse",
+   "type": "university",
+   "city": "Bern",
+   "canton": "BE",
+   "address": "Münstergasse 61, 3011 Bern",
+   "lat": 46.94732,
+   "lng": 7.44903,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free-registration",
+   "openingHours": {
+    "summary": "Daily 08:00–21:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "sat": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "sun": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ]
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Historic university reading rooms in the old town",
+   "url": "https://www.ub.unibe.ch/faculty_libraries/muenstergasse_library/index_eng.html",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=UB%20Bern%20%E2%80%93%20Bibliothek%20M%C3%BCnstergasse%2C%20M%C3%BCnstergasse%2061%2C%203011%20Bern",
+   "osmId": "node/6192632937",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "ub-bern-bibliothek-vonroll",
+   "name": "UB Bern – Bibliothek vonRoll",
+   "type": "university",
+   "city": "Bern",
+   "canton": "BE",
+   "address": "Fabrikstrasse 8, 3012 Bern",
+   "lat": 46.95371,
+   "lng": 7.42303,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free-registration",
+   "openingHours": {
+    "summary": null,
+    "week": null,
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "About 400 workspaces, open to the public",
+   "url": "https://www.ub.unibe.ch/teilbibliotheken/human__und_sozialwissenschaftliche_faecher/bibliothek_vonroll_bvr/index_ger.html",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=UB%20Bern%20%E2%80%93%20Bibliothek%20vonRoll%2C%20Fabrikstrasse%208%2C%203012%20Bern",
+   "osmId": "node/2706098604",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "kornhausbibliothek-bern",
+   "name": "Kornhausbibliothek Bern",
+   "type": "library",
+   "city": "Bern",
+   "canton": "BE",
+   "address": "Kornhausplatz 18, 3011 Bern",
+   "lat": 46.94899,
+   "lng": 7.44734,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Tue–Fri 10:00–19:00; Sat 10:00–17:00",
+    "week": {
+     "mon": [],
+     "tue": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Staffed hours. Unstaffed BiblioPlus hours 08:00–22:00 daily.",
+    "sundayMonths": null
+   },
+   "vibe": "City library with work desks and self-service cafeteria",
+   "url": "https://www.kob.ch/standort/hauptstelle-kornhausbibliothek/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kornhausbibliothek%20Bern%2C%20Kornhausplatz%2018%2C%203011%20Bern",
+   "osmId": "node/32606774",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "swiss-national-library",
+   "name": "Swiss National Library",
+   "type": "library",
+   "city": "Bern",
+   "canton": "BE",
+   "address": "Monbijoustrasse 74, 3007 Bern",
+   "lat": 46.9402,
+   "lng": 7.43562,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "many",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 09:00–18:00",
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": "Temporary location until 2034.",
+    "sundayMonths": null
+   },
+   "vibe": "About 40 quiet workspaces, 30 with power",
+   "url": "https://www.nb.admin.ch/de/arbeitsplaetze",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Swiss%20National%20Library%2C%20Monbijoustrasse%2074%2C%203007%20Bern",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "stadtbibliothek-biel",
+   "name": "Stadtbibliothek Biel",
+   "type": "library",
+   "city": "Biel/Bienne",
+   "canton": "BE",
+   "address": "General-Dufour-Strasse 26, 2502 Biel/Bienne",
+   "lat": 47.1401,
+   "lng": 7.24867,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "some",
+   "wifi": "free-open",
+   "openingHours": {
+    "summary": "Mon 14:00–18:30; Tue–Wed 09:00–18:30; Thu 09:00–20:00; Fri 09:00–18:30; Sat 09:00–17:00",
+    "week": {
+     "mon": [
+      [
+       "14:00",
+       "18:30"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "18:30"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "18:30"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "20:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "18:30"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "50 quiet workspaces in the reading room",
+   "url": "https://www.bibliobiel.ch/de",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stadtbibliothek%20Biel%2C%20General-Dufour-Strasse%2026%2C%202502%20Biel%2FBienne",
+   "osmId": "node/931379649",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "rolex-learning-center-epfl-library",
+   "name": "Rolex Learning Center (EPFL Library)",
+   "type": "university",
+   "city": "Ecublens",
+   "canton": "VD",
+   "address": "Rolex Learning Center, 1015 Lausanne",
+   "lat": 46.51841,
+   "lng": 6.56847,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "eduroam",
+   "openingHours": {
+    "summary": "Daily 07:00–24:00",
+    "week": {
+     "mon": [
+      [
+       "07:00",
+       "24:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:00",
+       "24:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:00",
+       "24:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:00",
+       "24:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:00",
+       "24:00"
+      ]
+     ],
+     "sat": [
+      [
+       "07:00",
+       "24:00"
+      ]
+     ],
+     "sun": [
+      [
+       "07:00",
+       "24:00"
+      ]
+     ]
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Iconic open-plan campus library, open to everyone",
+   "url": "https://www.epfl.ch/campus/library/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rolex%20Learning%20Center%20(EPFL%20Library)%2C%20Rolex%20Learning%20Center%2C%201015%20Lausanne",
+   "osmId": "node/1978513805",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "bcu-lausanne-riponne",
+   "name": "BCU Lausanne – Riponne",
+   "type": "university",
+   "city": "Lausanne",
+   "canton": "VD",
+   "address": "Place de la Riponne 6, 1014 Lausanne",
+   "lat": 46.52317,
+   "lng": 6.63357,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free-registration",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–22:00; Sat 08:00–17:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "sat": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "190 workstations in the Palais de Rumine",
+   "url": "https://www.bcu-lausanne.ch/en/site/riponne-site/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=BCU%20Lausanne%20%E2%80%93%20Riponne%2C%20Place%20de%20la%20Riponne%206%2C%201014%20Lausanne",
+   "osmId": "way/956197557",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "bibliotheque-de-geneve",
+   "name": "Bibliothèque de Genève",
+   "type": "library",
+   "city": "Genève",
+   "canton": "GE",
+   "address": "Promenade des Bastions 8, 1205 Genève",
+   "lat": 46.19885,
+   "lng": 6.14524,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free-registration",
+   "openingHours": {
+    "summary": "Mon–Fri 09:00–22:00; Sat 09:00–17:00",
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "22:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Reading room hours.",
+    "sundayMonths": null
+   },
+   "vibe": "Free study rooms in the Parc des Bastions",
+   "url": "https://www.bge-geneve.ch/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biblioth%C3%A8que%20de%20Gen%C3%A8ve%2C%20Promenade%20des%20Bastions%208%2C%201205%20Gen%C3%A8ve",
+   "osmId": "way/7870954",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "bibliotheque-de-la-cite",
+   "name": "Bibliothèque de la Cité",
+   "type": "library",
+   "city": "Genève",
+   "canton": "GE",
+   "address": "Place des Trois-Perdrix 5, 1204 Genève",
+   "lat": 46.2028,
+   "lng": 6.14504,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Tue–Fri 10:00–19:00; Sat 10:00–17:00; Sun 13:00–17:00",
+    "week": {
+     "mon": [],
+     "tue": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ],
+     "sun": [
+      [
+       "13:00",
+       "17:00"
+      ]
+     ]
+    },
+    "note": "Sundays only November to April.",
+    "sundayMonths": "11-04"
+   },
+   "vibe": "Large municipal library with 194 seats",
+   "url": "https://www.bm-geneve.ch/notice?id=aa289a02-9264-4f69-ab97-2db78893a685",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biblioth%C3%A8que%20de%20la%20Cit%C3%A9%2C%20Place%20des%20Trois-Perdrix%205%2C%201204%20Gen%C3%A8ve",
+   "osmId": "node/2169156779",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "university-of-geneva-library-uni-mail",
+   "name": "University of Geneva Library – Uni Mail",
+   "type": "university",
+   "city": "Genève",
+   "canton": "GE",
+   "address": "Boulevard du Pont-d'Arve 40, 1205 Genève",
+   "lat": 46.1952,
+   "lng": 6.13952,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free-registration",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–22:00; Sat–Sun 09:00–18:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "sun": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ]
+    },
+    "note": "Hours vary in summer and holidays.",
+    "sundayMonths": null
+   },
+   "vibe": "Big university library with 1,533 seats",
+   "url": "https://www.unige.ch/biblio/en/infos/locations/mail/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=University%20of%20Geneva%20Library%20%E2%80%93%20Uni%20Mail%2C%20Boulevard%20du%20Pont-d'Arve%2040%2C%201205%20Gen%C3%A8ve",
+   "osmId": "node/5817960273",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "zentral-und-hochschulbibliothek-luzern",
+   "name": "Zentral- und Hochschulbibliothek Luzern",
+   "type": "university",
+   "city": "Luzern",
+   "canton": "LU",
+   "address": "Sempacherstrasse 10, 6002 Luzern",
+   "lat": 47.04829,
+   "lng": 8.30729,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free-registration",
+   "openingHours": {
+    "summary": "Daily 08:00–20:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "sat": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "sun": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ]
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "About 150 workspaces and a bistro",
+   "url": "https://www.zhbluzern.ch/vor-ort-arbeiten/oeffnungszeiten",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zentral-%20und%20Hochschulbibliothek%20Luzern%2C%20Sempacherstrasse%2010%2C%206002%20Luzern",
+   "osmId": "relation/1298660",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "stadtbibliothek-luzern",
+   "name": "Stadtbibliothek Luzern",
+   "type": "library",
+   "city": "Luzern",
+   "canton": "LU",
+   "address": "Löwenplatz 10, 6000 Luzern",
+   "lat": 47.05697,
+   "lng": 8.31097,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 09:00–19:00; Sat–Sun 09:00–17:00",
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "sun": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Ergonomic work desks and reading corners",
+   "url": "https://bvl.ch/luzern-stadtbibliothek",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stadtbibliothek%20Luzern%2C%20L%C3%B6wenplatz%2010%2C%206000%20Luzern",
+   "osmId": "node/562623172",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "kantonsbibliothek-st-gallen-bibliothek-hauptpost",
+   "name": "Kantonsbibliothek St. Gallen – Bibliothek Hauptpost",
+   "type": "library",
+   "city": "St. Gallen",
+   "canton": "SG",
+   "address": "Gutenbergstrasse 2, 9000 St. Gallen",
+   "lat": 47.42264,
+   "lng": 9.37023,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–19:00; Sat 08:00–17:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Over 100 workspaces and a café opposite the station",
+   "url": "https://www.bibliosg.ch/home.html",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kantonsbibliothek%20St.%20Gallen%20%E2%80%93%20Bibliothek%20Hauptpost%2C%20Gutenbergstrasse%202%2C%209000%20St.%20Gallen",
+   "osmId": "node/5808776708",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "bibliothek-zug",
+   "name": "Bibliothek Zug",
+   "type": "library",
+   "city": "Zug",
+   "canton": "ZG",
+   "address": "St.-Oswalds-Gasse 21, 6300 Zug",
+   "lat": 47.16454,
+   "lng": 8.51509,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free-registration",
+   "openingHours": {
+    "summary": "Mon–Fri 09:00–19:00; Sat–Sun 09:00–16:00",
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "sun": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ]
+    },
+    "note": "Staffed hours; 07:00–23:00 with a library card. Closed Sundays in July and August.",
+    "sundayMonths": null
+   },
+   "vibe": "Study library with quiet desks and group rooms",
+   "url": "https://www.bibliothekzug.ch/de/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bibliothek%20Zug%2C%20St.-Oswalds-Gasse%2021%2C%206300%20Zug",
+   "osmId": "node/325147344",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "biblioteca-cantonale-di-lugano",
+   "name": "Biblioteca cantonale di Lugano",
+   "type": "library",
+   "city": "Lugano",
+   "canton": "TI",
+   "address": "Viale Carlo Cattaneo 6, 6900 Lugano",
+   "lat": 46.00425,
+   "lng": 8.95947,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "many",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 08:30–18:30; Sat 09:00–16:00",
+    "week": {
+     "mon": [
+      [
+       "08:30",
+       "18:30"
+      ]
+     ],
+     "tue": [
+      [
+       "08:30",
+       "18:30"
+      ]
+     ],
+     "wed": [
+      [
+       "08:30",
+       "18:30"
+      ]
+     ],
+     "thu": [
+      [
+       "08:30",
+       "18:30"
+      ]
+     ],
+     "fri": [
+      [
+       "08:30",
+       "18:30"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Closed Saturdays in July and August.",
+    "sundayMonths": null
+   },
+   "vibe": "Cantonal library",
+   "url": "https://www.sbt.ti.ch/bclu/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biblioteca%20cantonale%20di%20Lugano%2C%20Viale%20Carlo%20Cattaneo%206%2C%206900%20Lugano",
+   "osmId": "way/204984601",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "biblioteca-universitaria-di-lugano-usi",
+   "name": "Biblioteca universitaria di Lugano (USI)",
+   "type": "university",
+   "city": "Lugano",
+   "canton": "TI",
+   "address": "Via Giuseppe Buffi 13, 6900 Lugano",
+   "lat": 46.01137,
+   "lng": 8.95711,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free-registration",
+   "openingHours": {
+    "summary": "Mon–Fri 08:45–22:00; Sat 09:00–18:00",
+    "week": {
+     "mon": [
+      [
+       "08:45",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:45",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:45",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:45",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:45",
+       "22:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "About 200 study places on the USI campus",
+   "url": "https://en.bul.sbu.usi.ch/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biblioteca%20universitaria%20di%20Lugano%20(USI)%2C%20Via%20Giuseppe%20Buffi%2013%2C%206900%20Lugano",
+   "osmId": "relation/4567680",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "biblioteca-cantonale-di-locarno",
+   "name": "Biblioteca cantonale di Locarno",
+   "type": "library",
+   "city": "Locarno",
+   "canton": "TI",
+   "address": "Via Cappuccini 12, 6600 Locarno",
+   "lat": 46.17075,
+   "lng": 8.79494,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 09:00–19:00; Sat 09:00–13:00",
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "13:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Closed Saturdays in July and August.",
+    "sundayMonths": null
+   },
+   "vibe": "Cantonal library",
+   "url": "https://www.sbt.ti.ch/bclo/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biblioteca%20cantonale%20di%20Locarno%2C%20Via%20Cappuccini%2012%2C%206600%20Locarno",
+   "osmId": "node/3239149714",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "kantons-und-universitaetsbibliothek-freiburg",
+   "name": "Kantons- und Universitätsbibliothek Freiburg",
+   "type": "university",
+   "city": "Fribourg",
+   "canton": "FR",
+   "address": "Rue Saint-Michel 6, 1700 Fribourg",
+   "lat": 46.80599,
+   "lng": 7.15621,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–22:00; Sat 10:00–18:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "190 workspaces in the cantonal and university library",
+   "url": "https://www.fr.ch/de/kub/dienstleistungen/praktische-informationen/oeffnungszeiten-und-anreise",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kantons-%20und%20Universit%C3%A4tsbibliothek%20Freiburg%2C%20Rue%20Saint-Michel%206%2C%201700%20Fribourg",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "mediatheque-valais-sion",
+   "name": "Médiathèque Valais Sion",
+   "type": "library",
+   "city": "Sion",
+   "canton": "VS",
+   "address": "Rue de Lausanne 45, 1950 Sion",
+   "lat": 46.23112,
+   "lng": 7.35529,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon 08:30–18:00; Tue–Thu 08:30–19:00; Fri 08:30–18:00; Sat 08:30–17:00",
+    "week": {
+     "mon": [
+      [
+       "08:30",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:30",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:30",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:30",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:30",
+       "18:00"
+      ]
+     ],
+     "sat": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Cantonal media library",
+   "url": "https://www.mediathek.ch/de/zweigstellen-229.html",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=M%C3%A9diath%C3%A8que%20Valais%20Sion%2C%20Rue%20de%20Lausanne%2045%2C%201950%20Sion",
+   "osmId": "node/6179498324",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "mediathek-wallis-brig",
+   "name": "Mediathek Wallis Brig",
+   "type": "library",
+   "city": "Brig",
+   "canton": "VS",
+   "address": "Schlossstrasse 30, 3900 Brig",
+   "lat": 46.31539,
+   "lng": 7.98901,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 08:30–18:00; Sat 08:30–16:00",
+    "week": {
+     "mon": [
+      [
+       "08:30",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:30",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:30",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:30",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:30",
+       "18:00"
+      ]
+     ],
+     "sat": [
+      [
+       "08:30",
+       "16:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Cantonal media library",
+   "url": "https://www.mediathek.ch/de/zweigstellen-229.html",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mediathek%20Wallis%20Brig%2C%20Schlossstrasse%2030%2C%203900%20Brig",
+   "osmId": "way/274100880",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "kantonsbibliothek-graubuenden",
+   "name": "Kantonsbibliothek Graubünden",
+   "type": "library",
+   "city": "Chur",
+   "canton": "GR",
+   "address": "Karlihofplatz (Reichsgasse 37), 7000 Chur",
+   "lat": 46.84997,
+   "lng": 9.53414,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Accessible toilet in basement",
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 09:00–17:30; Sat 09:00–16:00",
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "17:30"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "17:30"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "17:30"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "17:30"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "17:30"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Staffed hours. Open Library 07:00–22:00 daily with a subscription.",
+    "sundayMonths": null
+   },
+   "vibe": "Cantonal library with study desks",
+   "url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kbg/ueberuns/BGRVerbund/Seiten/kbg.aspx",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kantonsbibliothek%20Graub%C3%BCnden%2C%20Karlihofplatz%20(Reichsgasse%2037)%2C%207000%20Chur",
+   "osmId": "node/6207167844",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "kantonsbibliothek-thurgau",
+   "name": "Kantonsbibliothek Thurgau",
+   "type": "library",
+   "city": "Frauenfeld",
+   "canton": "TG",
+   "address": "Promenadenstrasse 12, 8500 Frauenfeld",
+   "lat": 47.55622,
+   "lng": 8.89945,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–18:00; Sat 08:00–14:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "sat": [
+      [
+       "08:00",
+       "14:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Reading room with 28 workspaces",
+   "url": "https://kantonsbibliothek.tg.ch/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kantonsbibliothek%20Thurgau%2C%20Promenadenstrasse%2012%2C%208500%20Frauenfeld",
+   "osmId": "way/220908319",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "aargauer-kantonsbibliothek",
+   "name": "Aargauer Kantonsbibliothek",
+   "type": "library",
+   "city": "Aarau",
+   "canton": "AG",
+   "address": "Aargauerplatz, 5000 Aarau",
+   "lat": 47.3897,
+   "lng": 8.04492,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets on site",
+   "powerOutlets": "many",
+   "wifi": "free-registration",
+   "openingHours": {
+    "summary": "Mon–Wed 08:30–18:00; Thu 08:30–20:00; Fri 08:30–18:00; Sat 08:30–16:00",
+    "week": {
+     "mon": [
+      [
+       "08:30",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:30",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:30",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:30",
+       "20:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:30",
+       "18:00"
+      ]
+     ],
+     "sat": [
+      [
+       "08:30",
+       "16:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Extended hours in Dec/Jan and May/June.",
+    "sundayMonths": null
+   },
+   "vibe": "About 60 quiet workspaces with power",
+   "url": "https://www.ag.ch/de/themen/kultur-sport/kultur/bibliothek-archiv/kantonsbibliothek/ausleihe-und-benutzung",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aargauer%20Kantonsbibliothek%2C%20Aargauerplatz%2C%205000%20Aarau",
+   "osmId": "node/8096847033",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "stadtbibliothek-aarau",
+   "name": "Stadtbibliothek Aarau",
+   "type": "library",
+   "city": "Aarau",
+   "canton": "AG",
+   "address": "Graben 15, 5000 Aarau",
+   "lat": 47.3924,
+   "lng": 8.04612,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 10:00–18:00; Sat 10:00–16:00",
+    "week": {
+     "mon": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Staffed hours (also Sundays 10–16 in winter). Open Library 06:00–22:00 daily with a library card.",
+    "sundayMonths": null
+   },
+   "vibe": "City library",
+   "url": "https://www.stadtbibliothekaarau.ch/ueber-uns/oeffnungszeiten.html/1487",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stadtbibliothek%20Aarau%2C%20Graben%2015%2C%205000%20Aarau",
+   "osmId": "node/1675790462",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "zentralbibliothek-solothurn",
+   "name": "Zentralbibliothek Solothurn",
+   "type": "library",
+   "city": "Solothurn",
+   "canton": "SO",
+   "address": "Bielstrasse 39, 4500 Solothurn",
+   "lat": 47.20996,
+   "lng": 7.5292,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "unknown",
+   "openingHours": {
+    "summary": "Tue–Fri 10:00–18:30; Sat 10:00–16:00",
+    "week": {
+     "mon": [],
+     "tue": [
+      [
+       "10:00",
+       "18:30"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "18:30"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "18:30"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "18:30"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Staffed hours. Open Library Mon–Sat 07:00–22:00 with a library card.",
+    "sundayMonths": null
+   },
+   "vibe": "Central library",
+   "url": "https://zbsolothurn.ch/ueber-uns/oeffnungszeiten-und-standort",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zentralbibliothek%20Solothurn%2C%20Bielstrasse%2039%2C%204500%20Solothurn",
+   "osmId": "node/11826535577",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "stadtbibliothek-schaffhausen",
+   "name": "Stadtbibliothek Schaffhausen",
+   "type": "library",
+   "city": "Schaffhausen",
+   "canton": "SH",
+   "address": "Münsterplatz 1, 8200 Schaffhausen",
+   "lat": 47.69532,
+   "lng": 8.63707,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 10:00–18:00; Sat 10:00–16:00",
+    "week": {
+     "mon": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Historic main library on Münsterplatz",
+   "url": "https://bibliotheken-schaffhausen.ch/de/vor-ort/stadtbibliothek/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stadtbibliothek%20Schaffhausen%2C%20M%C3%BCnsterplatz%201%2C%208200%20Schaffhausen",
+   "osmId": "node/1714020953",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "bibliotheque-publique-et-universitaire-neuchatel",
+   "name": "Bibliothèque publique et universitaire Neuchâtel",
+   "type": "library",
+   "city": "Neuchâtel",
+   "canton": "NE",
+   "address": "Rue Saint-Maurice 4, 2000 Neuchâtel",
+   "lat": 46.99109,
+   "lng": 6.93065,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 12:00–18:30; Sat 10:00–16:00",
+    "week": {
+     "mon": [
+      [
+       "12:00",
+       "18:30"
+      ]
+     ],
+     "tue": [
+      [
+       "12:00",
+       "18:30"
+      ]
+     ],
+     "wed": [
+      [
+       "12:00",
+       "18:30"
+      ]
+     ],
+     "thu": [
+      [
+       "12:00",
+       "18:30"
+      ]
+     ],
+     "fri": [
+      [
+       "12:00",
+       "18:30"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Temporary site while the Collège latin is under renovation (until 2028).",
+    "sundayMonths": null
+   },
+   "vibe": "Temporary 'Petite BPu' with workspaces and a reading room open to all",
+   "url": "https://www.bpun.ch/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biblioth%C3%A8que%20publique%20et%20universitaire%20Neuch%C3%A2tel%2C%20Rue%20Saint-Maurice%204%2C%202000%20Neuch%C3%A2tel",
+   "osmId": "node/14155980007",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "stadt-und-regionalbibliothek-uster",
+   "name": "Stadt- und Regionalbibliothek Uster",
+   "type": "library",
+   "city": "Uster",
+   "canton": "ZH",
+   "address": "Bankstrasse 17, 8610 Uster",
+   "lat": 47.351,
+   "lng": 8.71673,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": null,
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Fri 10:00–18:00; Sat 10:00–16:00",
+    "week": {
+     "mon": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "Staffed hours; extra unstaffed hours with a library card.",
+    "sundayMonths": null
+   },
+   "vibe": "Regional library with work desks and a café",
+   "url": "https://www.uster.ch/stadtundregionalbibliothek",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stadt-%20und%20Regionalbibliothek%20Uster%2C%20Bankstrasse%2017%2C%208610%20Uster",
+   "osmId": "node/269120294",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "impact-hub-zuerich-colab",
+   "name": "Impact Hub Zürich Colab",
+   "type": "coworking",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Sihlquai 131, 8005 Zürich",
+   "lat": 47.38485,
+   "lng": 8.53376,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "Trial day CHF 10; memberships from CHF 135/month",
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 08:30–17:30",
+    "week": {
+     "mon": [
+      [
+       "08:30",
+       "17:30"
+      ]
+     ],
+     "tue": [
+      [
+       "08:30",
+       "17:30"
+      ]
+     ],
+     "wed": [
+      [
+       "08:30",
+       "17:30"
+      ]
+     ],
+     "thu": [
+      [
+       "08:30",
+       "17:30"
+      ]
+     ],
+     "fri": [
+      [
+       "08:30",
+       "17:30"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Founder and freelancer community",
+   "url": "https://zurich.impacthub.ch/angebot/coworking/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Impact%20Hub%20Z%C3%BCrich%20Colab%2C%20Sihlquai%20131%2C%208005%20Z%C3%BCrich",
+   "osmId": "node/7091001726",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "kraftwerk-impact-hub",
+   "name": "Kraftwerk (Impact Hub)",
+   "type": "cafe-work",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Selnaustrasse 25, 8001 Zürich",
+   "lat": 47.37231,
+   "lng": 8.53219,
+   "isFree": true,
+   "hasPaidOptions": true,
+   "priceSummary": "Café seating with purchase; meeting rooms from CHF 70/h",
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "many",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Mon–Tue 08:00–20:00; Wed 08:00–22:00; Thu–Fri 08:00–24:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "24:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "24:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Café and restaurant in a former power station",
+   "url": "https://zurich.impacthub.ch/en/about-us/locations/kraftwerk/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kraftwerk%20(Impact%20Hub)%2C%20Selnaustrasse%2025%2C%208001%20Z%C3%BCrich",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "spheres",
+   "name": "Sphères",
+   "type": "cafe-work",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Hardturmstrasse 66, 8005 Zürich",
+   "lat": 47.39198,
+   "lng": 8.51876,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": "Purchase expected",
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "unknown",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–23:00; Sat 09:00–19:30",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "23:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "23:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "23:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "23:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "23:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "19:30"
+      ]
+     ],
+     "sun": []
+    },
+    "note": "No laptops on Sundays and public holidays.",
+    "sundayMonths": null
+   },
+   "vibe": "Calm bar and bookshop with big tables",
+   "url": "https://www.spheres.cc/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sph%C3%A8res%2C%20Hardturmstrasse%2066%2C%208005%20Z%C3%BCrich",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "citizen-space",
+   "name": "Citizen Space",
+   "type": "coworking",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Heinrichstrasse 267A, 8005 Zürich",
+   "lat": 47.38897,
+   "lng": 8.52181,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "CHF 29/day excl. VAT",
+   "dayPassChf": 29,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 09:00–18:00",
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Bright desks in a former soap factory",
+   "url": "https://www.citizenspace.ch/tagesticket",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Citizen%20Space%2C%20Heinrichstrasse%20267A%2C%208005%20Z%C3%BCrich",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "westhive-zuerich-hardturm",
+   "name": "Westhive Zürich Hardturm",
+   "type": "coworking",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Hardturmstrasse 161, 8005 Zürich",
+   "lat": 47.3932,
+   "lng": 8.51211,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "Day pass from CHF 39",
+   "dayPassChf": 39,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 07:30–20:00",
+    "week": {
+     "mon": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": "Day pass hours.",
+    "sundayMonths": null
+   },
+   "vibe": "Large hub with restaurants and a gym",
+   "url": "https://www.westhive.com/de/coworking/day-pass/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Westhive%20Z%C3%BCrich%20Hardturm%2C%20Hardturmstrasse%20161%2C%208005%20Z%C3%BCrich",
+   "osmId": "node/5649121995",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "coworking-lounge-tessinerplatz",
+   "name": "Coworking Lounge Tessinerplatz",
+   "type": "coworking",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Tessinerplatz 7, 8002 Zürich",
+   "lat": 47.36409,
+   "lng": 8.53208,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "CHF 45/day; flex desk from CHF 150/month",
+   "dayPassChf": 45,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–17:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": "Hosted coworking hours.",
+    "sundayMonths": null
+   },
+   "vibe": "Coworking lounge by Enge station",
+   "url": "https://www.tessinerplatz.ch/coworking",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Coworking%20Lounge%20Tessinerplatz%2C%20Tessinerplatz%207%2C%208002%20Z%C3%BCrich",
+   "osmId": "node/6557478826",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "home-of-innovation",
+   "name": "Home of Innovation",
+   "type": "coworking",
+   "city": "Winterthur",
+   "canton": "ZH",
+   "address": "Klosterstrasse 34, 8406 Winterthur",
+   "lat": 47.48688,
+   "lng": 8.70699,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "Day pass from CHF 50; from CHF 100/month",
+   "dayPassChf": 50,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": null,
+    "week": null,
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Startup and innovation hub",
+   "url": "https://homeofinnovation.ch/coworking-winterthur/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Home%20of%20Innovation%2C%20Klosterstrasse%2034%2C%208406%20Winterthur",
+   "osmId": "node/12951884943",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "westhive-basel-rosental",
+   "name": "Westhive Basel Rosental",
+   "type": "coworking",
+   "city": "Basel",
+   "canton": "BS",
+   "address": "Rosentalstrasse 44, 4058 Basel",
+   "lat": 47.56587,
+   "lng": 7.60406,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "Day pass from CHF 39",
+   "dayPassChf": 39,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 07:30–20:00",
+    "week": {
+     "mon": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": "Day pass hours.",
+    "sundayMonths": null
+   },
+   "vibe": "Neighbourhood hub with roof terrace",
+   "url": "https://www.westhive.com/en/locations/basel-rosental/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Westhive%20Basel%20Rosental%2C%20Rosentalstrasse%2044%2C%204058%20Basel",
+   "osmId": "node/8296461555",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "impact-hub-bern",
+   "name": "Impact Hub Bern",
+   "type": "coworking",
+   "city": "Bern",
+   "canton": "BE",
+   "address": "Spitalgasse 28, 3011 Bern",
+   "lat": 46.94815,
+   "lng": 7.44227,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "Day pass CHF 45; unlimited from CHF 199/month",
+   "dayPassChf": 45,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Thu 08:00–18:00; Fri 08:00–16:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "16:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Social-impact community in the old town",
+   "url": "https://bern.impacthub.net/coworking",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Impact%20Hub%20Bern%2C%20Spitalgasse%2028%2C%203011%20Bern",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "effinger-kaffeebar-coworking",
+   "name": "Effinger Kaffeebar & Coworking",
+   "type": "coworking",
+   "city": "Bern",
+   "canton": "BE",
+   "address": "Effingerstrasse 10, 3011 Bern",
+   "lat": 46.94604,
+   "lng": 7.43589,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "CHF 38/day, CHF 22 half day",
+   "dayPassChf": 38,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "some",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–18:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Quiet coworking above a specialty coffee bar",
+   "url": "https://www.effinger.ch/coworking/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Effinger%20Kaffeebar%20%26%20Coworking%2C%20Effingerstrasse%2010%2C%203011%20Bern",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "westhive-zug-tech-cluster",
+   "name": "Westhive Zug Tech Cluster",
+   "type": "coworking",
+   "city": "Zug",
+   "canton": "ZG",
+   "address": "Oberallmendstrasse 18, 6300 Zug",
+   "lat": 47.18126,
+   "lng": 8.52357,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "Day pass from CHF 39",
+   "dayPassChf": 39,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 07:30–20:00",
+    "week": {
+     "mon": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": "Day pass hours.",
+    "sundayMonths": null
+   },
+   "vibe": "Industrial-style workspace",
+   "url": "https://www.westhive.com/en/locations/zug-tech-cluster/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Westhive%20Zug%20Tech%20Cluster%2C%20Oberallmendstrasse%2018%2C%206300%20Zug",
+   "osmId": "node/8838658026",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "westhive-geneva-pont-rouge",
+   "name": "Westhive Geneva Pont-Rouge",
+   "type": "coworking",
+   "city": "Grand-Lancy",
+   "canton": "GE",
+   "address": "Esplanade de Pont-Rouge 9, 1212 Grand-Lancy",
+   "lat": 46.18648,
+   "lng": 6.12599,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "Day pass from CHF 39",
+   "dayPassChf": 39,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 07:30–20:00",
+    "week": {
+     "mon": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:30",
+       "20:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": "Day pass hours.",
+    "sundayMonths": null
+   },
+   "vibe": "High-rise hub with restaurants and rooftop",
+   "url": "https://www.westhive.com/en/locations/geneva-pont-rouge/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Westhive%20Geneva%20Pont-Rouge%2C%20Esplanade%20de%20Pont-Rouge%209%2C%201212%20Grand-Lancy",
+   "osmId": "node/11029980228",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "impact-hub-geneva",
+   "name": "Impact Hub Geneva",
+   "type": "coworking",
+   "city": "Genève",
+   "canton": "GE",
+   "address": "Rue Fendt 1, 1201 Genève",
+   "lat": 46.21052,
+   "lng": 6.14118,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "CHF 45/day, CHF 30 half day",
+   "dayPassChf": 45,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 09:00–19:00",
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Impact-driven community",
+   "url": "https://geneva.impacthub.net/become-a-member/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Impact%20Hub%20Geneva%2C%20Rue%20Fendt%201%2C%201201%20Gen%C3%A8ve",
+   "osmId": "node/3643664393",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "voisins",
+   "name": "Voisins",
+   "type": "coworking",
+   "city": "Genève",
+   "canton": "GE",
+   "address": "Place De-Grenus 4, 1201 Genève",
+   "lat": 46.20653,
+   "lng": 6.14352,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "Day pass CHF 45 excl. VAT",
+   "dayPassChf": 45,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "unknown",
+   "openingHours": {
+    "summary": null,
+    "week": null,
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Coworking and private offices",
+   "url": "https://www.voisins.ch/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Voisins%2C%20Place%20De-Grenus%204%2C%201201%20Gen%C3%A8ve",
+   "osmId": "node/1450963279",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "impact-hub-lausanne",
+   "name": "Impact Hub Lausanne",
+   "type": "coworking",
+   "city": "Lausanne",
+   "canton": "VD",
+   "address": "Avenue des Bergières 10, 1004 Lausanne",
+   "lat": 46.52861,
+   "lng": 6.62622,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "From CHF 25",
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 09:00–18:00",
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Conversational open space in a historic hall",
+   "url": "https://lausanne.impacthub.net/en/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Impact%20Hub%20Lausanne%2C%20Avenue%20des%20Bergi%C3%A8res%2010%2C%201004%20Lausanne",
+   "osmId": "node/11947344146",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "impact-hub-ticino",
+   "name": "Impact Hub Ticino",
+   "type": "coworking",
+   "city": "Lugano",
+   "canton": "TI",
+   "address": "Via Antonio Ciseri 3, 6900 Lugano",
+   "lat": 46.00999,
+   "lng": 8.95285,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "CHF 33/day; from CHF 140/month",
+   "dayPassChf": 33,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "unknown",
+   "openingHours": {
+    "summary": "Mon–Fri 09:00–18:00",
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Community coworking near the centre",
+   "url": "https://www.ticino.impacthub.net/en/prezzi",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Impact%20Hub%20Ticino%2C%20Via%20Antonio%20Ciseri%203%2C%206900%20Lugano",
+   "osmId": "node/9764353966",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "leo-co-coworking",
+   "name": "Leo&Co Coworking",
+   "type": "coworking",
+   "city": "St. Gallen",
+   "canton": "SG",
+   "address": "St.Leonhard-Strasse 45, 9000 St. Gallen",
+   "lat": 47.42175,
+   "lng": 9.36945,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "CHF 35/day; from CHF 140/month",
+   "dayPassChf": 35,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "some",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 07:30–18:00",
+    "week": {
+     "mon": [
+      [
+       "07:30",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:30",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:30",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:30",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:30",
+       "18:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Focused coworking in the city centre",
+   "url": "https://leo-co.ch/home",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Leo%26Co%20Coworking%2C%20St.Leonhard-Strasse%2045%2C%209000%20St.%20Gallen",
+   "osmId": "node/9227670034",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "zeitplatz-coworking",
+   "name": "Zeitplatz Coworking",
+   "type": "coworking",
+   "city": "St. Gallen",
+   "canton": "SG",
+   "address": "Fürstenlandstrasse 35, 9000 St. Gallen",
+   "lat": 47.41423,
+   "lng": 9.35073,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "Day pass CHF 28.50",
+   "dayPassChf": 28.5,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "some",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 08:30–12:00, 14:00–17:30",
+    "week": {
+     "mon": [
+      [
+       "08:30",
+       "12:00"
+      ],
+      [
+       "14:00",
+       "17:30"
+      ]
+     ],
+     "tue": [
+      [
+       "08:30",
+       "12:00"
+      ],
+      [
+       "14:00",
+       "17:30"
+      ]
+     ],
+     "wed": [
+      [
+       "08:30",
+       "12:00"
+      ],
+      [
+       "14:00",
+       "17:30"
+      ]
+     ],
+     "thu": [
+      [
+       "08:30",
+       "12:00"
+      ],
+      [
+       "14:00",
+       "17:30"
+      ]
+     ],
+     "fri": [
+      [
+       "08:30",
+       "12:00"
+      ],
+      [
+       "14:00",
+       "17:30"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Coworking and seminar space",
+   "url": "https://www.zeitplatz.ch/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zeitplatz%20Coworking%2C%20F%C3%BCrstenlandstrasse%2035%2C%209000%20St.%20Gallen",
+   "osmId": "node/12085582449",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "colab-fribourg",
+   "name": "Colab Fribourg",
+   "type": "coworking",
+   "city": "Fribourg",
+   "canton": "FR",
+   "address": "Route de la Fonderie 2, 1700 Fribourg",
+   "lat": 46.79424,
+   "lng": 7.15463,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "Memberships from CHF 60/month excl. VAT",
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "unknown",
+   "openingHours": {
+    "summary": null,
+    "week": null,
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Network of shared workspaces",
+   "url": "https://www.colab-fribourg.ch/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Colab%20Fribourg%2C%20Route%20de%20la%20Fonderie%202%2C%201700%20Fribourg",
+   "osmId": "node/2922943562",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "coworking-neuchatel",
+   "name": "Coworking Neuchâtel",
+   "type": "coworking",
+   "city": "Neuchâtel",
+   "canton": "NE",
+   "address": "Place Numa-Droz 2, 2000 Neuchâtel",
+   "lat": 46.99095,
+   "lng": 6.9322,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "CHF 50/day excl. VAT",
+   "dayPassChf": 50,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–18:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": "Visitor hours; members 24/7.",
+    "sundayMonths": null
+   },
+   "vibe": "Association-run coworking by the lake",
+   "url": "https://coworking-neuchatel.ch/en/coworking-space-neuchatel/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Coworking%20Neuch%C3%A2tel%2C%20Place%20Numa-Droz%202%2C%202000%20Neuch%C3%A2tel",
+   "osmId": "node/12252423696",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "coworking-uferbau",
+   "name": "Coworking Uferbau",
+   "type": "coworking",
+   "city": "Solothurn",
+   "canton": "SO",
+   "address": "Ritterquai 8, 4500 Solothurn",
+   "lat": 47.20702,
+   "lng": 7.53956,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "From CHF 20/half day; flex from CHF 120/month",
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "some",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–18:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Riverside coworking",
+   "url": "https://coworkinguferbau.ch/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Coworking%20Uferbau%2C%20Ritterquai%208%2C%204500%20Solothurn",
+   "osmId": "node/10891811967",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "coisworking",
+   "name": "Coisworking",
+   "type": "coworking",
+   "city": "Biel/Bienne",
+   "canton": "BE",
+   "address": "Wasserstrasse 42, 2502 Biel/Bienne",
+   "lat": 47.14251,
+   "lng": 7.257,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "5-day pass CHF 220/month excl. VAT",
+   "dayPassChf": null,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 09:00–17:00",
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Design-oriented coworking",
+   "url": "https://coisworking.ch/?page_id=272&lang=de",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Coisworking%2C%20Wasserstrasse%2042%2C%202502%20Biel%2FBienne",
+   "osmId": "node/5797074859",
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "b2-hotel-coworking",
+   "name": "B2 Hotel Coworking",
+   "type": "cafe-work",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Brandschenkestrasse 152, 8002 Zürich",
+   "lat": 47.36444,
+   "lng": 8.52436,
+   "isFree": true,
+   "hasPaidOptions": false,
+   "priceSummary": "Purchase expected",
+   "dayPassChf": null,
+   "toilets": true,
+   "toiletsNote": "Toilets in the hotel's public areas",
+   "powerOutlets": "many",
+   "wifi": "free",
+   "openingHours": {
+    "summary": "Daily 24h",
+    "week": {
+     "mon": [
+      [
+       "00:00",
+       "24:00"
+      ]
+     ],
+     "tue": [
+      [
+       "00:00",
+       "24:00"
+      ]
+     ],
+     "wed": [
+      [
+       "00:00",
+       "24:00"
+      ]
+     ],
+     "thu": [
+      [
+       "00:00",
+       "24:00"
+      ]
+     ],
+     "fri": [
+      [
+       "00:00",
+       "24:00"
+      ]
+     ],
+     "sat": [
+      [
+       "00:00",
+       "24:00"
+      ]
+     ],
+     "sun": [
+      [
+       "00:00",
+       "24:00"
+      ]
+     ]
+    },
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Open hotel workspace in a former brewery",
+   "url": "https://www.b2hotel.ch/de/b2gether/coworking-spaces/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=B2%20Hotel%20Coworking%2C%20Brandschenkestrasse%20152%2C%208002%20Z%C3%BCrich",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "orbiz-josef",
+   "name": "ORBIZ Josef",
+   "type": "coworking",
+   "city": "Zürich",
+   "canton": "ZH",
+   "address": "Josefstrasse 214a, 8005 Zürich",
+   "lat": 47.38722,
+   "lng": 8.52334,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "CHF 40/day, CHF 25 half day",
+   "dayPassChf": 40,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": null,
+    "week": null,
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Modern business coworking",
+   "url": "https://orbiz-flex.ch/standort-angebot/josef-day-pass",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ORBIZ%20Josef%2C%20Josefstrasse%20214a%2C%208005%20Z%C3%BCrich",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "orbiz-aeschengraben",
+   "name": "ORBIZ Aeschengraben",
+   "type": "coworking",
+   "city": "Basel",
+   "canton": "BS",
+   "address": "Aeschengraben 9, 4051 Basel",
+   "lat": 47.55043,
+   "lng": 7.59431,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "Day pass from CHF 40",
+   "dayPassChf": 40,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": null,
+    "week": null,
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Modern business coworking",
+   "url": "https://orbiz-flex.ch/angebot/day-pass",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ORBIZ%20Aeschengraben%2C%20Aeschengraben%209%2C%204051%20Basel",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "flexdesk-chur",
+   "name": "FlexDesk Chur",
+   "type": "coworking",
+   "city": "Chur",
+   "canton": "GR",
+   "address": "Bahnhofplatz 3, 7000 Chur",
+   "lat": 46.85361,
+   "lng": 9.52991,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "CHF 50/day",
+   "dayPassChf": 50,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": null,
+    "week": null,
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Coworking right at Chur station",
+   "url": "https://flex-desk.ch/day-pass/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=FlexDesk%20Chur%2C%20Bahnhofplatz%203%2C%207000%20Chur",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "office-lab-zug-freiruum",
+   "name": "Office LAB Zug Freiruum",
+   "type": "coworking",
+   "city": "Zug",
+   "canton": "ZG",
+   "address": "Zählerweg 12, 6300 Zug",
+   "lat": 47.17773,
+   "lng": 8.51358,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "CHF 30/day excl. VAT",
+   "dayPassChf": 30,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": null,
+    "week": null,
+    "note": null,
+    "sundayMonths": null
+   },
+   "vibe": "Quiet, professional workspace",
+   "url": "https://www.officelab.ch/coworking-zug",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Office%20LAB%20Zug%20Freiruum%2C%20Z%C3%A4hlerweg%2012%2C%206300%20Zug",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  },
+  {
+   "id": "der-hauptsitz",
+   "name": "Der Hauptsitz",
+   "type": "coworking",
+   "city": "Bern",
+   "canton": "BE",
+   "address": "Speichergasse 4, 3011 Bern",
+   "lat": 46.95026,
+   "lng": 7.44301,
+   "isFree": false,
+   "hasPaidOptions": true,
+   "priceSummary": "CHF 25/day; from CHF 130/month",
+   "dayPassChf": 25,
+   "toilets": null,
+   "toiletsNote": null,
+   "powerOutlets": "unknown",
+   "wifi": "included",
+   "openingHours": {
+    "summary": "Mon–Fri 08:00–18:00",
+    "week": {
+     "mon": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "18:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "note": "Register in advance for a day pass.",
+    "sundayMonths": null
+   },
+   "vibe": "Creative coworking in the PROGR arts centre",
+   "url": "https://www.derhauptsitz.ch/",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Der%20Hauptsitz%2C%20Speichergasse%204%2C%203011%20Bern",
+   "osmId": null,
+   "lastVerified": "2026-12"
+  }
+ ]
+}

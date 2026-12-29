@@ -1,0 +1,33 @@
+name: Refresh data
+on:
+  schedule:
+    - cron: "15 3 * * *"
+  workflow_dispatch:
+    inputs:
+      osm:
+        description: "Also run the OSM check"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  id-token: write
+concurrency: refresh-data
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: EV stations
+        run: |
+          npm run sync || (sleep 30 && npm run sync)
+          node scripts/push-data.mjs stations
+      - name: OSM check (Sundays)
+        if: ${{ !cancelled() && (inputs.osm || github.event_name == 'schedule') }}
+        run: |
+          if [ "${{ inputs.osm }}" = "true" ] || [ "$(date -u +%u)" = "7" ]; then node scripts/push-data.mjs osm; fi

@@ -1,0 +1,16 @@
+{
+  "name": "SwissMap",
+  "short_name": "SwissMap",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "description": "One map for EV charging, thermal baths, padel and places to work in Switzerland.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
