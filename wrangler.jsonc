@@ -11,9 +11,9 @@
   },
   "routes": [
     {
-      "pattern": "swissmap.coolsolutions.ch",
-      "custom_domain": true
-    }
+       "pattern": "swissmap.coolsolutions.ch", "custom_domain": true },
+    { "pattern": "swiss-charge-map.coolsolutions.ch", "custom_domain": true },
+    { "pattern": "thermemap.coolsolutions.ch", "custom_domain": true }
   ],
   "triggers": {
     "crons": [
