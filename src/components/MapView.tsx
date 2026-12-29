@@ -6,7 +6,7 @@ import { esc } from "../lib/util";
 
 const CH: L.LatLngTuple[] = [[45.85, 6.0], [47.8, 10.45]];
 
-type Props = { cat: Category; items: Place[]; selected: Place | null; origin: LatLng | null; onSelect: (id: string) => void };
+type Props = { fitKey?: string; cat: Category; items: Place[]; selected: Place | null; origin: LatLng | null; onSelect: (id: string) => void };
 
 function icon(cat: Category, p: Place, sel: boolean) {
   const m = cat.marker(p);
@@ -14,7 +14,7 @@ function icon(cat: Category, p: Place, sel: boolean) {
   return L.divIcon({ className: "pin-wrap", html: `<div class="pin${m.wide ? " wide" : ""}${sel ? " sel" : ""}" style="background:${m.color}">${esc(m.label)}</div>`, iconSize: [w, 26], iconAnchor: [w / 2, 13] });
 }
 
-export function MapView({ cat, items, selected, origin, onSelect }: Props) {
+export function MapView({ fitKey = "", cat, items, selected, origin, onSelect }: Props) {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map | null>(null);
   const layer = useRef<any>(null);
@@ -60,13 +60,13 @@ export function MapView({ cat, items, selected, origin, onSelect }: Props) {
   useEffect(() => {
     const m = map.current!;
     const outside = items.some((p) => !L.latLngBounds(CH).pad(0.02).contains([p.lat, p.lng]));
-    const key = cat.id + outside;
+    const key = cat.id + (fitKey || outside);
     if (!items.length || fitted.current === key) return;
     const first = !fitted.current;
     fitted.current = key;
     if (origin) { if (first) m.setView([origin.lat, origin.lng], 11); }
     else if (cat.cluster) m.fitBounds(CH);
-    else m.fitBounds(L.latLngBounds(items.map((p) => [p.lat, p.lng] as [number, number])), { paddingTopLeft: [30, 50], paddingBottomRight: [30, window.innerWidth < 800 ? 170 : 40], maxZoom: 11 });
+    else m.fitBounds(L.latLngBounds(items.map((p) => [p.lat, p.lng] as [number, number])), { paddingTopLeft: [30, 50], paddingBottomRight: [30, window.innerWidth < 800 ? (fitKey ? 215 : 170) : 40], maxZoom: 11 });
   }, [cat, items, origin]);
 
   useEffect(() => {

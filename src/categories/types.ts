@@ -8,7 +8,7 @@ export type Option = { value: string; label: string };
 type Base<T> = { id: string; label: string; test?: (item: T, value: any, state: FilterState) => boolean };
 export type FilterDef<T> =
   | (Base<T> & { kind: "toggle"; default?: boolean; always?: boolean })
-  | (Base<T> & { kind: "choice"; options: Option[]; default: string; quick?: boolean })
+  | (Base<T> & { kind: "choice"; options: Option[]; default: string; quick?: boolean; /** Show every option, default included, in its own quick-filter row. */ quickRow?: boolean; refit?: boolean })
   | (Base<T> & { kind: "multi"; options: Option[]; default: string[] })
   | (Base<T> & { kind: "range"; min: number; max: number; step: number; default: number; format: (v: number) => string })
   | (Base<T> & { kind: "custom"; default: any; isActive?: (v: any) => boolean; render: (value: any, set: (v: any) => void) => ReactNode });
@@ -42,7 +42,7 @@ export interface Category<T extends Place = any> {
   maxList?: number;
   marker: (item: T) => MarkerSpec;
   legend: { color: string; label: string }[];
-  row: (item: T) => { subtitle: string; badge?: string };
+  row: (item: T) => { subtitle: string; badge?: string; tag?: string };
   detail: (item: T, state: FilterState) => ReactNode;
   verified?: (item: T) => string | null;
   extraView?: { label: string; render: (items: T[], state: FilterState) => ReactNode };
@@ -58,5 +58,12 @@ export async function loadJson<T>(file: string): Promise<T> {
   if (!res.ok) throw new Error(`Could not load ${file} (${res.status})`);
   return res.json();
 }
+
+/** Country filter for categories that include places near the Swiss border. */
+export const countryFilter = <T extends { country?: string }>(): FilterDef<T> => ({
+  kind: "choice", quickRow: true, refit: true, id: "country", label: "Country", default: "ALL",
+  options: [{ value: "ALL", label: "All" }, ...["CH", "DE", "AT", "FR", "IT"].map((c) => ({ value: c, label: c }))],
+  test: (p, v) => v === "ALL" || (p.country ?? "CH") === v,
+});
 
 export const byDistance = <T,>(): SortDef<T> => ({ id: "distance", label: "Closest", compare: (a, b) => (a.km ?? 0) - (b.km ?? 0) });

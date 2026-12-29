@@ -51,8 +51,9 @@ The public app needs **no secrets**. Never commit real values; use `.dev.vars` l
 Unknown values are `null` / `"unknown"` and shown as "Not published". Nothing is estimated except the travel hint in the UI.
 
 - **EV charging:** [ich-tanke-strom.ch OCPI API](https://api.emobility-prod.prometheon.bfe.admin.ch/ocpi/) (Swiss Federal Office of Energy), [supercharge.info](https://supercharge.info/) and [Niek/tesla-superchargers](https://github.com/Niek/tesla-superchargers).
-- **Thermal baths:** 62 baths in Switzerland and near the border (carried over from ThermeMap).
-- **Padel:** discovered via OpenStreetMap and PadelCompass; prices only from official club sites. Sources are listed per club.
+- **Thermal baths:** 72 baths in Switzerland and in the nearby border region (DE, AT, FR, IT).
+- **Padel:** 111 clubs (62 in Switzerland, 49 in the border region of DE, AT, FR, IT), discovered via OpenStreetMap, PadelCompass and Playtomic; prices only from official club sites. Sources are listed per club. Border clubs have `country`, `region` and `canton: null`.
+- **Border region:** Thermal baths and padel show Switzerland plus the border region by default. EUR prices are converted at `eurToChf` (0.94); the CHF price filters use that conversion.
 - **Coworking & study:** official venue sites, OpenStreetMap and public directories. "Open now" uses regular hours in Europe/Zurich and ignores public holidays. Many venues don't publish toilet or outlet details, so those stay unknown.
 
 ## Keeping data fresh

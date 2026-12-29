@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { COUNTRIES } from "../lib/util";
 
 export function Facts({ items }: { items: [string, ReactNode | null | undefined][] }) {
   return (
@@ -21,5 +22,8 @@ export function Links({ links }: { links: ([string, string | null | undefined] |
       ))}
     </div>
   );
+}
+export function CountryTag({ code }: { code: string | undefined }) {
+  return code ? <span className="ctag" title={COUNTRIES[code]?.name}>{code}</span> : null;
 }
 export const yesNo = (v: boolean | null | undefined) => (v == null ? null : v ? "Yes" : "No");

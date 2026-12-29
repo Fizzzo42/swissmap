@@ -7,6 +7,17 @@ export const CANTONS: Record<string, string> = {
   TG: "Thurgau", TI: "Ticino Tessin", UR: "Uri", VD: "Vaud Waadt", VS: "Valais Wallis", ZG: "Zug", ZH: "Zürich Zurich",
 };
 
+export const COUNTRIES: Record<string, { name: string; search: string }> = {
+  CH: { name: "Switzerland", search: "Switzerland Schweiz Suisse" },
+  DE: { name: "Germany", search: "Germany Deutschland" },
+  AT: { name: "Austria", search: "Austria Österreich" },
+  FR: { name: "France", search: "France Frankreich" },
+  IT: { name: "Italy", search: "Italy Italien Italia" },
+};
+export const countryText = (c: string) => `${c} ${COUNTRIES[c]?.search ?? ""}`;
+/** Country code shown on places outside Switzerland. */
+export const borderTag = (c: string | undefined) => (c && c !== "CH" ? c : undefined);
+
 export const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
 export function haversineKm(aLat: number, aLng: number, bLat: number, bLng: number): number {

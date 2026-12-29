@@ -2,8 +2,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CATEGORIES, getCategory } from "./categories";
 import type { Category, FilterDef, FilterState, LatLng, Loaded, Place } from "./categories/types";
 import { MapView } from "./components/MapView";
+import { CountryTag } from "./components/ui";
 import { searchPlaces } from "./lib/places";
-import { fmtKm, fmtVerified, haversineKm, norm, suggestEditUrl, suggestPlaceUrl, travelHint } from "./lib/util";
+import { COUNTRIES, fmtKm, fmtVerified, haversineKm, norm, suggestEditUrl, suggestPlaceUrl, travelHint } from "./lib/util";
 
 const cache = new Map<string, Promise<Loaded<Place>>>();
 function loadCat(c: Category) {
@@ -153,7 +154,10 @@ function View({ cat, origin, setOrigin }: { cat: Category; origin: Origin | null
                 </div>
               </div>
             ) : (
+              <>
+              {cat.filters.map((f) => f.kind === "choice" && f.quickRow ? <div key={f.id} className="chips quick qrow" role="group" aria-label={f.label}>{f.options.map((o) => <button key={o.value} type="button" title={COUNTRIES[o.value]?.name ?? "Switzerland + border region"} aria-pressed={state[f.id] === o.value} className={state[f.id] === o.value ? "chip on" : "chip"} onClick={() => setters[f.id](o.value)}>{o.label}</button>)}</div> : null)}
               <div className="chips quick">{cat.filters.flatMap((f) => f.kind === "choice" && f.quick ? f.options.filter((o) => o.value !== f.default && o.value.length > 2).map((o) => <button key={f.id + o.value} type="button" aria-pressed={state[f.id] === o.value} className={state[f.id] === o.value ? "chip on" : "chip"} onClick={() => setters[f.id](state[f.id] === o.value ? f.default : o.value)}>{o.label}</button>) : [])}{toggles.slice(0, 6).map((f) => <button key={f.id} type="button" aria-pressed={!!state[f.id]} className={state[f.id] ? "chip on" : "chip"} onClick={() => setters[f.id](!state[f.id])}>{f.label}</button>)}</div>
+              </>
             )}
           </div>
         ) : null}
@@ -186,7 +190,7 @@ function View({ cat, origin, setOrigin }: { cat: Category; origin: Origin | null
                   return (
                     <li key={item.id}><button type="button" onClick={() => onSelect(item.id)}>
                       <span className="dot" style={{ background: cat.marker(item).color }} />
-                      <span className="rowmain"><strong>{item.name}</strong><small>{r.subtitle}{km != null ? ` · ${fmtKm(km)}` : ""}</small></span>
+                      <span className="rowmain"><strong>{item.name}</strong><small>{r.tag ? <CountryTag code={r.tag} /> : null}{r.subtitle}{km != null ? ` · ${fmtKm(km)}` : ""}</small></span>
                       {r.badge ? <span className="badge">{r.badge}</span> : null}
                     </button></li>
                   );
@@ -199,7 +203,7 @@ function View({ cat, origin, setOrigin }: { cat: Category; origin: Origin | null
         </div>
       </aside>
       <section className="mapwrap">
-        <MapView cat={cat} items={items} selected={selected} origin={origin} onSelect={onSelect} />
+        <MapView cat={cat} items={items} fitKey={cat.filters.filter((f) => f.kind === "choice" && f.refit).map((f) => state[f.id]).join("|")} selected={selected} origin={origin} onSelect={onSelect} />
         <div className="legend">{cat.legend.map((l) => <span key={l.label}><i className="dot" style={{ background: l.color }} />{l.label}</span>)}</div>
         {extra && cat.extraView ? <div className="overlay"><button className="btn close" onClick={() => setExtra(false)}>Close</button>{cat.extraView.render(prepared, state)}</div> : null}
       </section>
