@@ -11,7 +11,11 @@
     "freshness": "node scripts/freshness-check.mjs",
     "validate": "node scripts/validate-data.mjs",
     "deploy": "npm run validate && npm run build && wrangler deploy",
-    "sync:push": "npm run sync && wrangler kv key put snapshot --path data/snapshot.json --binding STATIONS --remote && wrangler kv key put freshness:ev --path data/freshness-ev.json --binding STATIONS --remote"
+    "sync:push": "npm run sync && wrangler kv key put snapshot --path data/snapshot.json --binding STATIONS --remote && wrangler kv key put freshness:ev --path data/freshness-ev.json --binding STATIONS --remote",
+    "check": "tsc -p tsconfig.app.json --noEmit && tsc -p tsconfig.worker.json --noEmit && for f in scripts/*.mjs shared/*.mjs; do node --check $f || exit 1; done",
+    "test:unit": "npm run validate && node --import tsx --test test/*.test.mjs",
+    "test:e2e": "node --import tsx test/e2e.mjs",
+    "test": "npm run check && npm run build && npm run test:unit && npm run test:e2e"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
@@ -26,6 +30,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "concurrently": "^10.1.0",
+    "playwright": "^1.66.1",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
     "vite": "^8.4.5",

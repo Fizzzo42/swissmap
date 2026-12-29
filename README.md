@@ -89,3 +89,14 @@ If `/api/freshness` shows a failed EV refresh, push a snapshot from any machine 
 `swiss-charge-map.coolsolutions.ch` and `thermemap.coolsolutions.ch` redirect (301) to the matching category.
 
 Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL).
+
+## Testing & CI
+
+```bash
+npm ci && npx playwright install chromium
+npm test
+```
+
+`npm test` validates the datasets, tests the Worker, data loaders and every category's filters and detail cards with mocked upstream APIs, and walks all categories in headless Chromium.
+
+GitHub Actions (`.github/workflows/ci.yml`) runs these checks on every push to `main` and every pull request. No secrets are needed. Dependabot (`.github/dependabot.yml`) checks for updates monthly, groups minor and patch updates into one PR and keeps major updates separate.

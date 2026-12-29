@@ -40,7 +40,7 @@ export default defineCategory<Bath>({
     <>
       <p className="eyebrow"><CountryTag code={borderTag(b.country)} />{b.waterType}</p>
       <h2>{b.name}</h2>
-      <p className="muted">{b.town}, {b.region}{b.rating != null ? ` · ★ ${b.rating.toFixed(1)} (${b.reviewCount?.toLocaleString("en-CH")} Google reviews)` : ""}</p>
+      <p className="muted">{b.town}, {b.region}{b.rating != null ? ` · ★ ${b.rating.toFixed(1)}${b.reviewCount != null ? ` (${b.reviewCount.toLocaleString("en-CH")} Google reviews)` : ""}` : ""}</p>
       <p className="lead">{b.worthVisiting}</p>
       <Facts items={[["Adult entry", price(b) && `${price(b)}${b.priceLocal ? ` (${b.priceLocal})` : ""}`], ["Water", b.waterTempC], ["Vibe", b.vibe[0].toUpperCase() + b.vibe.slice(1)]]} />
       {b.priceNote ? <p className="note">{b.priceNote}</p> : null}

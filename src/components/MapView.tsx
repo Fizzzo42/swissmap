@@ -30,7 +30,11 @@ export function MapView({ fitKey = "", cat, items, selected, origin, onSelect }:
     map.current = m;
     const ro = new ResizeObserver(() => m.invalidateSize());
     ro.observe(el.current!);
-    return () => { fitted.current = ""; ro.disconnect(); m.remove(); map.current = null; layer.current = null; };
+    return () => {
+      fitted.current = ""; ro.disconnect();
+      // Leaflet 1.x leaves a zoom-transition timer pending; it throws if the map is removed mid-animation.
+      (m as any)._animatingZoom = false;
+      m.stop(); m.remove(); map.current = null; layer.current = null; };
   }, []);
 
   useEffect(() => {

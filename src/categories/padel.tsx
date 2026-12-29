@@ -49,7 +49,7 @@ export default defineCategory<Club>({
     <>
       <p className="eyebrow"><CountryTag code={borderTag(c.country)} />{L[c.setting]} padel</p>
       <h2>{c.name}</h2>
-      <p className="muted">{c.address} ({c.canton ?? `${c.region}, ${COUNTRIES[c.country ?? "CH"]?.name}`}){c.rating != null ? ` · ★ ${c.rating} (${c.reviewCount})` : ""}</p>
+      <p className="muted">{c.address} ({c.canton ?? `${c.region}, ${COUNTRIES[c.country ?? "CH"]?.name}`}){c.rating != null ? ` · ★ ${c.rating}${c.reviewCount != null ? ` (${c.reviewCount})` : ""}` : ""}</p>
       <div className="hero">{range(c) ?? <span className="hero-na">Price shown when booking</span>} {c.priceUnit ? <small>{U[c.priceUnit]}</small> : null}</div>
       {c.priceNote ? <p className="note">{c.priceNote}</p> : null}
       <Facts items={[["Courts", courts(c)], ["Off-peak", amount(c.offPeakChf, c.offPeakEur)], ["Peak", amount(c.peakChf, c.peakEur)], ["Booking", c.bookingPlatform], ["Parking", c.parking && P[c.parking] + (c.parkingNote ? ` · ${c.parkingNote}` : "")], ["Racket rental", yesNo(c.equipmentRental)], ["Lighting", yesNo(c.lighting)]]} />
